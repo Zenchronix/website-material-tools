@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Material Tools"
+  short_description: "整理建站素材、AI建站工具、截图建议和文章角度清单"
+  default_prompt: "Use $website-material-tools to plan a Chinese article about AI website-building materials, with categories, links, screenshot suggestions, and access caveats."
